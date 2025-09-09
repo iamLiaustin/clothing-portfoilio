@@ -632,10 +632,13 @@ header .navbar a:hover{
   #menu-bar{
     display: initial;
   }
+  .topheader{
+        padding: 5px 10px;
+  }
 
   header .navbar{
     position: absolute;
-    bottom: 60%;
+    bottom: 55%;
     z-index: 10001;
     opacity: 95%;
     left: 0; right:0;
